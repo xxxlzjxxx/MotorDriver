@@ -1,6 +1,6 @@
 (ExpressProject ""
   (ProjectVersion "19981106")
-  (SoftwareVersion "25.1 S040 (4438746)  [5/24/2026]-[11/23/26]")
+  (SoftwareVersion "25.1 S040 (4438746)  [5/24/2026]-[11/24/26]")
   (ProjectType "PCB")
   (Folder "Design Resources"
     (Folder "Library"
@@ -159,14 +159,14 @@
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 310 0 911"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 297 0 911"))
       (Tab 0))
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1564 28 933")
-        (Scroll "3248 1590")
-        (Zoom "296")
+        (Placement "44 0 1 -1 -1 -1 -1 5 1577 28 933")
+        (Scroll "0 310")
+        (Zoom "148")
         (Occurrence "/"))
       (Path
          "D:\GITHUB\MOTORDRIVER\HARDWARE\ESP32_HOOK_2M_V10_261116\ESP32_HOOK_2M_V10_261116.DSN")
@@ -175,9 +175,9 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1564 28 933")
-        (Scroll "0 0")
-        (Zoom "296")
+        (Placement "44 0 1 -1 -1 -1 -1 5 1577 28 933")
+        (Scroll "0 721")
+        (Zoom "148")
         (Occurrence "/"))
       (Path
          "D:\GITHUB\MOTORDRIVER\HARDWARE\ESP32_HOOK_2M_V10_261116\ESP32_HOOK_2M_V10_261116.DSN")
@@ -186,9 +186,9 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1564 28 933")
-        (Scroll "1454 944")
-        (Zoom "200")
+        (Placement "44 0 1 -1 -1 -1 -1 5 1577 28 933")
+        (Scroll "0 848")
+        (Zoom "148")
         (Occurrence "/"))
       (Path
          "D:\GITHUB\MOTORDRIVER\HARDWARE\ESP32_HOOK_2M_V10_261116\ESP32_HOOK_2M_V10_261116.DSN")
